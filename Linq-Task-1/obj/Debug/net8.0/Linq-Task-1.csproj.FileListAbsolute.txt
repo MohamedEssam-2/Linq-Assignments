@@ -1,0 +1,14 @@
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\bin\Debug\net8.0\Linq-Task-1.exe
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\bin\Debug\net8.0\Linq-Task-1.deps.json
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\bin\Debug\net8.0\Linq-Task-1.runtimeconfig.json
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\bin\Debug\net8.0\Linq-Task-1.dll
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\bin\Debug\net8.0\Linq-Task-1.pdb
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\Linq-Task-1.GeneratedMSBuildEditorConfig.editorconfig
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\Linq-Task-1.AssemblyInfoInputs.cache
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\Linq-Task-1.AssemblyInfo.cs
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\Linq-Task-1.csproj.CoreCompileInputs.cache
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\Linq-Task-1.dll
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\refint\Linq-Task-1.dll
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\Linq-Task-1.pdb
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\Linq-Task-1.genruntimeconfig.cache
+I:\vs projects c#\project-2\Linq-Task-1\Linq-Task-1\obj\Debug\net8.0\ref\Linq-Task-1.dll
